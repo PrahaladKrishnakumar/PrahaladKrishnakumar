@@ -1,0 +1,34 @@
+{
+  "thesis": {
+    "words": ["thesis", "cat", "cats", "children", "mis-c", "misc", "fip", "covid", "coronavirus", "feline", "transcriptomics", "msc"],
+    "answer": "Some children become very ill after a SARS-CoV-2 infection (MIS-C). Some cats become very ill during a feline coronavirus infection (FIP). Prahalad compared 102 blood transcriptomes from the two diseases and their controls.\n\nOf 3,262 gene pairs that change significantly in both species, **81.4% change in the same direction**. Neutrophil programmes are shared. Interferon responses are different.\n\nTwo limits: there were only 5 control cats, and part of the shared signal can come from a change in the mix of blood cells.\n\n[See the thesis on the portfolio](https://prahaladkrishnakumar.github.io/PrahaladKrishnakumar/#thesis)"
+  },
+  "now": {
+    "words": ["now", "current", "currently", "today", "lung", "nsclc", "cancer", "working"],
+    "answer": "Prahalad works on a multi-modal machine learning framework for **non-small cell lung cancer** at the Bioinformatics Project and Research Institute. It has three parts: transcriptomic biomarkers, kinase drug interactions, and protein language models. He also writes the manuscript from his MSc thesis."
+  },
+  "papers": {
+    "words": ["paper", "papers", "publication", "publications", "published", "patent", "review", "e3", "ligase", "ligases", "protac", "journal"],
+    "answer": "- Review, 2026: [E3 ubiquitin ligases: structural diversity, dysregulation in disease, and their emerging role in targeted therapeutic strategies](https://doi.org/10.3389/fmolb.2026.1745654), *Frontiers in Molecular Biosciences* (second author)\n- Article, 2024: gastro-intestinal stromal tumor and computer aided drug design, *JETIR* 11(2) (first author)\n- Indian patent application 202511108447 A: Huntingtin–HAP40 complex (published 26 December 2025)"
+  },
+  "code": {
+    "words": ["code", "repo", "repos", "repository", "project", "projects", "github", "glioblastoma", "chembinder", "python", "run"],
+    "answer": "Start with [Glioblastoma cell states](https://github.com/PrahaladKrishnakumar/Bioinformatics-Pipelines/tree/main/GBM-MultiOmics-GSE57872). It downloads its own public data and maps 430 single cells from 5 tumours.\n\nThen see [ChemBinder ML](https://github.com/PrahaladKrishnakumar/ChemBinder-ML-Automated-Virtual-Screening-Pipeline). It ranks molecules by their similarity to a reference molecule. It is a learning project, not a validated binding model."
+  },
+  "tools": {
+    "words": ["tool", "tools", "skill", "skills", "software", "lab", "wet", "stack", "techniques", "languages"],
+    "answer": "- **Analyse:** R, Python, DESeq2, limma, biomaRt, CIBERSORTx\n- **Chemistry:** AutoDock Vina, CB-Dock2, ClusPro, Biopython, RDKit, PyMOL\n- **Gloves on:** cloning, cell culture, RT-qPCR, flow cytometry, ELISA, HLA typing\n- **Talk:** BioRender, English, Hindi, Tamil"
+  },
+  "name": {
+    "words": ["name", "dna", "sequence", "prahalad", "codon", "xhoi", "spell"],
+    "answer": "Each letter of PRAHALAD is also the one-letter code of an amino acid. So the name can be written in DNA:\n\n```text\nCCT CGA GCT CAC GCA TTG GCC GAT\n P   R   A   H   A   L   A   D\n```\n\nBases 2 to 7 are `CTCGAG`, the cut site of the enzyme XhoI."
+  },
+  "contact": {
+    "words": ["contact", "email", "message", "hire", "collaborate", "linkedin", "reach", "talk", "meet"],
+    "answer": "Send Prahalad a message on [LinkedIn](https://www.linkedin.com/in/prahalad-krishnakumar). He wants to hear from people who work on gene regulation, disease mechanisms or translational genetics."
+  },
+  "spider": {
+    "words": ["spider", "crawler", "crawl", "web", "bot", "chatbot", "you", "who"],
+    "answer": "I am Codon, a small program with a fixed list of answers. I am not Prahalad, and I am not an AI model.\n\nThe spider is a web crawler. One time each week it visits Prahalad's public pages and draws what it finds. The code for both of us is in the [bots folder](https://github.com/PrahaladKrishnakumar/PrahaladKrishnakumar/tree/main/bots)."
+  }
+}

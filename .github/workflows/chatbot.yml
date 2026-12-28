@@ -1,0 +1,17 @@
+name: Chatbot
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  answer:
+    if: startsWith(github.event.issue.title, 'Codon:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bots/chatbot.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
