@@ -11,6 +11,8 @@
 
 I am a molecular scientist from Mumbai with an MSc from Imperial College London (Distinction). I work on four sides of biology: I **a**nalyse data, I work on the **c**hemistry of drugs, I put my **g**loves on, and I **t**alk about it.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/spider-dark.svg"><img src="assets/spider-light.svg" width="100%" alt="A small brown spider walks across the page and spins a DNA double helix as its silk."></picture>
+
 ### My work as a genome
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/genome-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/genome-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/genome-dark.svg"><img src="assets/genome-light.svg" width="100%" alt="Genome browser of my work from 2023 to 2026. Analyse: MIS-C and FIP thesis, lung cancer machine learning. Chemistry: E3 ligase review, c-KIT, Tau chaperones, Huntingtin-HAP40. Gloves on: transplant immunology, antibody cloning. Talk: IEEE PES chairperson, student representative, newsletter."></picture>
