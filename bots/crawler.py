@@ -61,7 +61,7 @@ PAGES = [
     ("chembinder", "C", lambda: repo("ChemBinder-ML-Automated-Virtual-Screening-Pipeline")),
     ("E3 review", "C", paper),
     ("ORCID", "T", orcid),
-    ("profile", "G", lambda: "you are here"),
+    ("clisub", "G", lambda: repo("clinical-survival-bench")),
 ]
 
 

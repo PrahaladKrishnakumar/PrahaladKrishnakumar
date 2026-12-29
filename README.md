@@ -13,7 +13,7 @@ I am a molecular scientist from Mumbai with an MSc from Imperial College London 
 
 ### My work as a genome
 
-<picture><source media="(max-width: 600px)" srcset="assets/genome-mobile.svg"><img src="assets/genome.svg" width="100%" alt="Genome browser of my work from 2023 to 2026. Analyse: MIS-C and FIP thesis, lung cancer machine learning. Chemistry: E3 ligase review, c-KIT, Tau chaperones, Huntingtin-HAP40. Gloves on: transplant immunology, antibody cloning. Talk: IEEE PES chairperson, student representative, newsletter."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/genome-mobile.svg"><img src="assets/genome.svg" width="100%" alt="Genome browser of my work from 2023 to 2026. Analyse: MIS-C and FIP thesis, lung cancer machine learning, breast cancer benchmark. Chemistry: E3 ligase review, c-KIT, Tau chaperones, Huntingtin-HAP40. Gloves on: transplant immunology, antibody cloning. Talk: IEEE PES chairperson, student representative, newsletter."></picture>
 
 ### Ask my chatbot
 
@@ -42,6 +42,8 @@ The spider is a real web crawler. Each Monday it visits these pages and draws th
 
 <div align="center">
 
+<a href="https://github.com/PrahaladKrishnakumar/clinical-survival-bench"><picture><source media="(max-width: 600px)" srcset="assets/tile-clisub-mobile.svg"><img src="assets/tile-clisub.svg" width="100%" alt="CliSuB: do patients from other hospitals make a prediction better? A Python package and a preprint. The gain is largest with few own patients."></picture></a>
+
 <a href="https://prahaladkrishnakumar.github.io/PrahaladKrishnakumar/#thesis"><img src="assets/tile-thesis.svg" width="415" alt="MSc thesis: children, cats and coronavirus. Of 3,262 gene pairs, 81.4% change in the same direction."></a>
 <a href="https://github.com/PrahaladKrishnakumar/Bioinformatics-Pipelines/tree/main/GBM-MultiOmics-GSE57872"><img src="assets/tile-glioblastoma.svg" width="415" alt="Glioblastoma cell states: a map of 430 single cells from 5 tumours."></a>
 <a href="https://doi.org/10.3389/fmolb.2026.1745654"><img src="assets/tile-e3.svg" width="415" alt="E3 ligases as drug targets: review in Frontiers in Molecular Biosciences, 2026."></a>
@@ -62,9 +64,10 @@ There were only 5 control cats. Also, part of the shared signal can come from a 
 </details>
 
 <details>
-<summary><b>Publications and patent application</b></summary>
+<summary><b>Publications, preprint and patent application</b></summary>
 <br>
 
+- **Krishnakumar P**. When do data from other cohorts improve breast cancer prediction? A benchmark of local, external and combined training data. Zenodo, 2026. Preprint, not peer reviewed. [Read it](https://doi.org/10.5281/zenodo.25740668)
 - Sriram S, **Krishnakumar P**, Sudandiradoss C. E3 ubiquitin ligases: structural diversity, dysregulation in disease, and their emerging role in targeted therapeutic strategies. *Front. Mol. Biosci.* 2026;13:1745654. [Read it](https://doi.org/10.3389/fmolb.2026.1745654)
 - **Krishnakumar P**, Kumari U. Analysis of gastro-intestinal stromal tumor by computer aided drug designing and bioinformatics tools. *JETIR* 2024;11(2):c56–c65.
 - Kumari U, **Krishnakumar P**, Archith Raj M, Chandar R. Multiomics and in-silico analysis of Huntingtin–HAP40 complex with BioPython. Indian patent application 202511108447 A, published 26 December 2025.

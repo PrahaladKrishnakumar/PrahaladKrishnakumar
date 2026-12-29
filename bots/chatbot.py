@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 ANSWERS = json.loads((Path(__file__).parent / "answers.json").read_text())
-MENU = "I know about these subjects: the **thesis**, current work (**now**), **papers**, **code**, **tools**, the **name** in DNA, **contact** and the **spider**. Open a new issue with a title such as `Codon: thesis`."
+MENU = "I know about these subjects: the **thesis**, the breast cancer **benchmark**, current work (**now**), **papers**, **code**, **tools**, the **name** in DNA, **contact** and the **spider**. Open a new issue with a title such as `Codon: thesis`."
 SIGN = "\n\n---\n*Codon, a bot with fixed answers.*"
 
 
